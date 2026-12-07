@@ -81,7 +81,11 @@ platforms   Linux · nginx · systemd · Docker · GitHub Actions · React · Ne
   <img src="assets/sec-activity-dark.svg?v=4" alt="04 Activity" width="100%">
 </picture>
 
-<img alt="Contribution koi" src="https://raw.githubusercontent.com/Nanda070/Nanda070/output/koi.gif" width="420">
+<img alt="Contribution koi" src="https://raw.githubusercontent.com/Nanda070/Nanda070/output/koi.gif" width="260">
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com/?user=Nanda070&hide_border=true&background=060913&stroke=1F2A47&ring=7C9BFF&fire=FF6B9A&currStreakLabel=5BF5B0&sideLabels=8793B3&currStreakNum=E9EEFC&sideNums=E9EEFC&dates=8793B3" alt="Contribution streak" />
 
 <br><br>
 
