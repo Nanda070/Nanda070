@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate Contribution Koi
 
 on:
   schedule:
@@ -10,19 +10,18 @@ on:
 
 jobs:
   generate:
-    permissions: 
+    permissions:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
     steps:
-      - name: Generate github-contribution-grid-snake.svg
-        uses: Platane/snk/svg-only@v3
+      - name: git-profile-koi
+        uses: yalongwastaken/git-koi@v1.0.2
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: nanda070
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-koi-dark.svg?palette=github-dark
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
