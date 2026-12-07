@@ -81,11 +81,7 @@ platforms   Linux · nginx · systemd · Docker · GitHub Actions · React · Ne
   <img src="assets/sec-activity-dark.svg?v=4" alt="04 Activity" width="100%">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nanda070/Nanda070/output/github-contribution-grid-koi-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nanda070/Nanda070/output/github-contribution-grid-koi.svg">
-  <img alt="Contribution koi" src="https://raw.githubusercontent.com/Nanda070/Nanda070/output/github-contribution-grid-koi-dark.svg" width="100%">
-</picture>
+<img alt="Contribution koi" src="https://raw.githubusercontent.com/Nanda070/Nanda070/output/koi.gif" width="420">
 
 <br><br>
 
