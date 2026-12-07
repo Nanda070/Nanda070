@@ -9,4 +9,4 @@
 @keyframes draw{from{stroke-dashoffset:420}to{stroke-dashoffset:0}}
 .draw{stroke-dasharray:420;animation:draw 3.5s ease-out infinite alternate}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.ln{opacity:1}}
-</style></defs><text x="0" y="40" class="m" font-size="13.5" font-weight="700" fill="#3D5BD9" text-anchor="start" >02</text><text x="36" y="40" class="s" font-size="23" font-weight="750" fill="#0C1222" text-anchor="start" letter-spacing="-.5">Also built</text><line x1="188" y1="34" x2="854" y2="34" stroke="#CDD5EE"/><text x="1000" y="39" class="m" font-size="12.5" font-weight="400" fill="#4D5B85" text-anchor="end" >ecosystem &amp; tools</text></svg>
+</style></defs><text x="4" y="40" class="m" font-size="13.5" font-weight="700" fill="#3D5BD9" text-anchor="start" >02</text><text x="40" y="40" class="s" font-size="23" font-weight="750" fill="#0C1222" text-anchor="start" letter-spacing="-.5">Also built</text><line x1="192" y1="34" x2="850" y2="34" stroke="#CDD5EE"/><text x="996" y="39" class="m" font-size="12.5" font-weight="400" fill="#4D5B85" text-anchor="end" >ecosystem &amp; tools</text></svg>

@@ -205,7 +205,7 @@ def render_hero(t: dict) -> str:
     stats = [
         ("1.29M", "servers served (Juniper)"),
         ("18 ms", "p95 query time from 1.4 s"),
-        ("270k+", "daily views (ChetMedia)"),
+        ("700+", "auto customs (Val Qauym)"),
         ("60+", "plugins in PhoeCord"),
     ]
     for i, (val, label) in enumerate(stats):
@@ -220,12 +220,12 @@ def render_hero(t: dict) -> str:
 def render_section(num: str, title: str, right: str, t: dict) -> str:
     W, H = 1000, 62
     tw = sans_w(title, 24)
-    rx = 1000 - mono_w(right, 12.5) - 18
+    rx = 996 - mono_w(right, 12.5) - 18
     b = [
-        txt(0, 40, num, 13.5, t["signal"], "m", 700),
-        txt(36, 40, title, 23, t["text"], weight=750, extra='letter-spacing="-.5"'),
-        f'<line x1="{36 + tw + 22:.0f}" y1="34" x2="{rx:.0f}" y2="34" stroke="{t["border"]}"/>',
-        txt(1000, 39, right, 12.5, t["muted"], "m", anchor="end"),
+        txt(4, 40, num, 13.5, t["signal"], "m", 700),
+        txt(40, 40, title, 23, t["text"], weight=750, extra='letter-spacing="-.5"'),
+        f'<line x1="{40 + tw + 22:.0f}" y1="34" x2="{rx:.0f}" y2="34" stroke="{t["border"]}"/>',
+        txt(996, 39, right, 12.5, t["muted"], "m", anchor="end"),
     ]
     return svg(W, H, "".join(b))
 
@@ -325,7 +325,7 @@ def render_flagship_valqauym(t: dict) -> str:
 # ---------------------------------------------------------------- Compact Tiles (490x142)
 TILES = [
     ("tile-1", "CHETERIN", "518 servers", "Multi-server bot with a browser dashboard for per-guild modules.", "Python · aiohttp · React", "mint"),
-    ("tile-2", "CHETMEDIA", "270k views/day", "Anime streaming in the Cheterin ecosystem, peaking at 370k views/day.", "Web · Streaming", "signal"),
+    ("tile-2", "CHETERIN MEDIA", "Repository", "Media module and tooling in the Cheterin ecosystem.", "Cheterin · GitHub", "signal"),
     ("tile-3", "DISCORD QUESTS × VAL", "Partner dev", "Partnership work on Discord Quests for VALORANT (Orbs connection).", "Partnership · Architecture", "flare"),
     ("tile-4", "RP-STATE-MIRROR", "GTA5RP Gov", "Faction bot and web dashboard for documents, fines and registrations.", "TypeScript · discord.js · Next.js", "signal"),
     ("tile-5", "ASTRA PLUGINS", "4 plugins", "Production Minecraft plugins: AstraSMP, AstraBuild, AstraOP, AstraIP.", "Java · Paper", "mint"),
