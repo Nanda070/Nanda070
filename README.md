@@ -89,12 +89,6 @@ platforms   Linux · nginx · systemd · Docker · GitHub Actions · React · Ne
 
 <br><br>
 
-<img alt="Contribution koi" src="https://raw.githubusercontent.com/Nanda070/Nanda070/output/koi.gif" width="128" height="128" />
-<br>
-<sub>daily activity pond</sub>
-
-<br><br>
-
 <a href="https://adnan070.me">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=5">
