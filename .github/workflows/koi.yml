@@ -16,13 +16,19 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: git-profile-koi
+      - name: Generate Koi (Dark)
         uses: yalongwastaken/git-koi@v1.0.2
         with:
           github_user_name: nanda070
-          outputs: |
-            dist/github-contribution-grid-koi.svg
-            dist/github-contribution-grid-koi-dark.svg?palette=github-dark
+          svg_out_path: dist/github-contribution-grid-koi-dark.svg
+          theme: github-dark
+
+      - name: Generate Koi (Light)
+        uses: yalongwastaken/git-koi@v1.0.2
+        with:
+          github_user_name: nanda070
+          svg_out_path: dist/github-contribution-grid-koi.svg
+          theme: github-light
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
