@@ -17,10 +17,11 @@ jobs:
 
     steps:
       - name: Generate Koi
-        uses: yalongwastaken/git-koi@main
+        uses: yalongwastaken/git-koi@v1.0.1
         with:
           login: nanda070
           output-dir: dist
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
