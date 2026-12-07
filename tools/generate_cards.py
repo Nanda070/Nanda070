@@ -384,16 +384,20 @@ def render_toolbox(t: dict) -> str:
     return svg(W, H, "".join(b), defs + clip)
 
 
-# ---------------------------------------------------------------- Footer (1000x120)
+# ---------------------------------------------------------------- Footer (1000x112)
 def render_footer(t: dict) -> str:
-    W, H = 1000, 116
-    defs = dots("df", t) + glow("gf", t["mint"], "12%", "50%", t["glow"] * 0.8)
-    clip, base = panel(W, H, t, "df", "gf")
+    W, H = 1000, 112
+    defs = dots("df", t) + glow("gf", t["mint"], "10%", "50%", t["glow"] * 0.75)
+    clip, base = panel(W, H, t, "df", "gf", rx=18)
+    btn_w = 158
+    bx, by = W - 32 - btn_w, 34
     b = [
         base,
-        txt(36, 52, "Building something that needs solid backend or systems work?", 20, t["text"], weight=750),
-        txt(36, 80, "Open to part-time roles in Hungary / EU remote · up to 30 h/week.", 14.5, t["muted"]),
-        txt(W - 36, 64, "adnan070.me →", 14, t["mint"], "m", 700, "end"),
+        f'<circle cx="40" cy="40" r="4" fill="{t["mint"]}" class="pulse"/>',
+        txt(54, 44, "OPEN TO PART-TIME BACKEND / EU REMOTE · UP TO 30 H/WEEK", 11, t["mint"], "m", 600, extra='letter-spacing="1.4"'),
+        txt(36, 76, "Need solid backend, database, or native tooling work?", 20, t["text"], weight=750, extra='letter-spacing="-.3"'),
+        f'<rect x="{bx}" y="{by}" width="{btn_w}" height="44" rx="12" fill="{t["mint"]}" fill-opacity=".12" stroke="{t["mint"]}" stroke-opacity=".5"/>',
+        txt(bx + btn_w / 2, by + 27, "adnan070.me →", 13.5, t["mint"], "m", 700, "middle"),
     ]
     return svg(W, H, "".join(b), defs + clip)
 
