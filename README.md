@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=5">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=5">
-  <img src="assets/hero-dark.svg?v=5" alt="Adnan (Nanda070) — Backend and platform developer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=6">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=6">
+  <img src="assets/hero-dark.svg?v=6" alt="Adnan (Nanda070) — Backend and platform developer" width="100%">
 </picture>
 
 <br>
@@ -16,9 +16,9 @@
 
 <a href="https://github.com/Nanda070/phoecord">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/flagship-phoecord-dark.svg?v=5">
-    <source media="(prefers-color-scheme: light)" srcset="assets/flagship-phoecord-light.svg?v=5">
-    <img src="assets/flagship-phoecord-dark.svg?v=5" alt="PhoeCord: native Discord mod loader in Rust with local proxy and WASM plugins, 140+ plugins, 3000+ users" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/flagship-phoecord-dark.svg?v=6">
+    <source media="(prefers-color-scheme: light)" srcset="assets/flagship-phoecord-light.svg?v=6">
+    <img src="assets/flagship-phoecord-dark.svg?v=6" alt="PhoeCord: native Discord mod loader in Rust with local proxy and WASM plugins, 150+ plugins, 20,000+ users" width="100%">
   </picture>
 </a>
 
