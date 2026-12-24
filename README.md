@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=6">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=6">
-  <img src="assets/hero-dark.svg?v=6" alt="Adnan (Nanda070) — Backend and platform developer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=7">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=7">
+  <img src="assets/hero-dark.svg?v=7" alt="Adnan (Nanda070) — Backend and platform developer" width="100%">
 </picture>
 
 <br>
@@ -16,9 +16,9 @@
 
 <a href="https://github.com/Nanda070/phoecord">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/flagship-phoecord-dark.svg?v=7">
-    <source media="(prefers-color-scheme: light)" srcset="assets/flagship-phoecord-light.svg?v=7">
-    <img src="assets/flagship-phoecord-dark.svg?v=7" alt="PhoeCord: native Discord mod loader in Rust with local proxy and WASM plugins, 150+ plugins, 20,000+ users" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/flagship-phoecord-dark.svg?v=8">
+    <source media="(prefers-color-scheme: light)" srcset="assets/flagship-phoecord-light.svg?v=8">
+    <img src="assets/flagship-phoecord-dark.svg?v=8" alt="PhoeCord: native Discord mod loader in Rust with local proxy and WASM plugins, 150+ plugins, 50,000+ users" width="100%">
   </picture>
 </a>
 
@@ -36,9 +36,9 @@
 
 <a href="https://valqauym.kz">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/flagship-valqauym-dark.svg?v=4">
-    <source media="(prefers-color-scheme: light)" srcset="assets/flagship-valqauym-light.svg?v=4">
-    <img src="assets/flagship-valqauym-dark.svg?v=4" alt="Val Qauym: VALORANT community platform with 700+ automated customs" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/flagship-valqauym-dark.svg?v=5">
+    <source media="(prefers-color-scheme: light)" srcset="assets/flagship-valqauym-light.svg?v=5">
+    <img src="assets/flagship-valqauym-dark.svg?v=5" alt="Val Qauym: VALORANT community platform with 700+ automated customs" width="100%">
   </picture>
 </a>
 
@@ -50,7 +50,7 @@
   <img src="assets/sec-more-dark.svg?v=4" alt="02 Also built" width="100%">
 </picture>
 
-<a href="https://github.com/Nanda070/Cheterin-Bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-1-dark.svg?v=4"><source media="(prefers-color-scheme: light)" srcset="assets/tile-1-light.svg?v=4"><img src="assets/tile-1-dark.svg?v=4" alt="Cheterin: multi-server bot with web dashboard" width="49.5%"></picture></a> <a href="https://github.com/Nanda070/cheterin-media"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-2-dark.svg?v=4"><source media="(prefers-color-scheme: light)" srcset="assets/tile-2-light.svg?v=4"><img src="assets/tile-2-dark.svg?v=4" alt="Cheterin Media: media module and tooling in the Cheterin ecosystem" width="49.5%"></picture></a>
+<a href="https://github.com/Nanda070/Cheterin-Bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-1-dark.svg?v=4"><source media="(prefers-color-scheme: light)" srcset="assets/tile-1-light.svg?v=4"><img src="assets/tile-1-dark.svg?v=4" alt="Cheterin: multi-server bot with web dashboard" width="49.5%"></picture></a> <a href="https://github.com/Nanda070/cheterin-media"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-2-dark.svg?v=5"><source media="(prefers-color-scheme: light)" srcset="assets/tile-2-light.svg?v=5"><img src="assets/tile-2-dark.svg?v=5" alt="Cheterin Media: anime streaming, discontinued" width="49.5%"></picture></a>
 
 <a href="https://adnan070.me/work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-3-dark.svg?v=4"><source media="(prefers-color-scheme: light)" srcset="assets/tile-3-light.svg?v=4"><img src="assets/tile-3-dark.svg?v=4" alt="Discord Quests x VALORANT partnership" width="49.5%"></picture></a> <a href="https://github.com/Nanda070/RP-State-Mirror"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-4-dark.svg?v=4"><source media="(prefers-color-scheme: light)" srcset="assets/tile-4-light.svg?v=4"><img src="assets/tile-4-dark.svg?v=4" alt="RP-State-Mirror: GTA5RP faction bot and dashboard" width="49.5%"></picture></a>
 
